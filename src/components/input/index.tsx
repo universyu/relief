@@ -38,7 +38,7 @@ export const Input = () => {
   }
 
   return (
-    <Box sx={{ width: '100%', maxWidth: 520, mx: 'auto', px: { xs: 2, sm: 0 } }}>
+    <Box sx={{ width: '100%', maxWidth: 800, mx: 'auto', px: { xs: 2, sm: 0 } }}>
       <Card
         elevation={0}
         sx={{
@@ -77,7 +77,7 @@ export const Input = () => {
               alt="预览图片"
               sx={{
                 width: '100%',
-                height: { xs: 240, sm: 300 },
+                height: { xs: 240, sm: 450 },
                 objectFit: 'contain',
                 display: 'block',
                 backgroundColor: '#eef2f7',
@@ -126,7 +126,7 @@ export const Input = () => {
             onClick={openFilePicker}
             sx={{
               p: 3,
-              height: { xs: 240, sm: 300 },
+              height: { xs: 240, sm: 450 },
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
